@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.card{
+    @apply bg-white rounded overflow-hidden shadow-md relative;
+}
+.capsule{
+    @apply bg-secondary-100 text-gray-400 text-xs font-bold rounded-full p-2 absolute top-0 ml-2 mt-2;
+}
